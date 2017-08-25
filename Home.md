@@ -27,3 +27,30 @@ Output
     +--------+
     | Berlin |
     +--------+
+
+### Groups
+
+    cat <<EOF | graph-easy                                                                                                         /Users/ssarnobat/sarnobat.git/src/grapheasy
+    [Bonn] --> [Berlin]
+    [Bonn] --> [Ulm]
+    (West Germany
+    [Bonn]
+    [Ulm]
+    )
+    EOF
+
+Output:
+    + - - - - - - - -+
+    ' West Germany   '
+    '                '
+    ' +------------+ '     +--------+
+    ' |    Bonn    | ' --> | Berlin |
+    ' +------------+ '     +--------+
+    '   |            '
+    '   |            '
+    '   v            '
+    ' +------------+ '
+    ' |    Ulm     | '
+    ' +------------+ '
+    '                '
+    + - - - - - - - -+
