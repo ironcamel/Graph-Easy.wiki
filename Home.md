@@ -40,6 +40,7 @@ Output
     EOF
 
 Output:
+
     + - - - - - - - -+
     ' West Germany   '
     '                '
