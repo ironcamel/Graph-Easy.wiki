@@ -30,7 +30,7 @@ Output
 
 ### Groups
 
-    cat <<EOF | graph-easy                                                                                                         /Users/ssarnobat/sarnobat.git/src/grapheasy
+    cat <<EOF | graph-easy                         
     [Bonn] --> [Berlin]
     [Bonn] --> [Ulm]
     (West Germany
