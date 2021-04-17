@@ -8,6 +8,11 @@
     sudo make install
     PATH=$PATH:/opt/local/libexec/perl5.12/sitebin/graph-easy
 
+If that doesn't work, try:
+
+    perl -MCPAN -e shell
+    install Graph::Easy
+
 ## Examples
 
 ### Hello World
