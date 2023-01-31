@@ -13,6 +13,12 @@ If that doesn't work, try:
     perl -MCPAN -e shell
     install Graph::Easy
 
+## Use without Installation
+
+```
+cat my.grapheasy.txt | perl -I Graph-Easy-0.76/lib/  bin/graph-easy
+```
+
 ## Examples
 
 ### Hello World
